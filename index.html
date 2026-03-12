@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,7 +10,7 @@
     <script type="module" src="script.js"></script>
   </head>
   <body>
-<div class="icon" data-light="light1">
+    <div class="icon" data-light="light1">
       <img src="https://assets.codepen.io/605876/spotify.png" alt="spotify" />
     </div>
     <div class="icon" data-light="light2">
@@ -89,12 +89,7 @@
           <!-- Blend lights pair by pair -->
           <feBlend in="light1" in2="light2" mode="screen" result="blend12" />
           <feBlend in="light3" in2="light4" mode="screen" result="blend34" />
-          <feBlend
-            in="blend12"
-            in2="blend34"
-            mode="screen"
-            result="allLights"
-          />
+          <feBlend in="blend12" in2="blend34" mode="screen" result="allLights" />
 
           <!-- Apply lighting over shape -->
           <feComposite
@@ -109,6 +104,5 @@
         </filter>
       </svg>
     </article>
-    
   </body>
 </html>
