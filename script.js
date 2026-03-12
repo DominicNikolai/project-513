@@ -2,7 +2,6 @@ import { Pane } from 'https://cdn.skypack.dev/tweakpane@4.0.4';
 import gsap from 'https://cdn.skypack.dev/gsap@3.13.0';
 import Draggable from 'https://cdn.skypack.dev/gsap@3.13.0/Draggable';
 gsap.registerPlugin(Draggable);
-
 const config = {
   theme: 'dark',
   border: 2,
