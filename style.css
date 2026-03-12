@@ -80,7 +80,8 @@
       border-radius: 12px;
       border: calc(var(--border) * 1px) solid #0000;
       background: color-mix(in oklch, canvasText, #0000 85%);
-      mask: linear-gradient(#0000 0 100%) padding-box,
+      mask:
+        linear-gradient(#0000 0 100%) padding-box,
         linear-gradient(#fff 0 100%) border-box;
       mask-composite: intersect;
     }
@@ -92,7 +93,8 @@
       border-radius: 12px;
       border: calc(var(--border) * 1px) solid #0000;
       background: canvasText;
-      mask: linear-gradient(#0000 0 100%) padding-box,
+      mask:
+        linear-gradient(#0000 0 100%) padding-box,
         linear-gradient(#fff 0 100%) border-box;
       mask-composite: intersect;
       filter: url(#lighting);
@@ -154,8 +156,9 @@
     display: grid;
     place-items: center;
     min-height: 100vh;
-    font-family: 'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue',
-      Helvetica, Arial, sans-serif, system-ui;
+    font-family:
+      'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue', Helvetica,
+      Arial, sans-serif, system-ui;
   }
 
   body::before {
@@ -165,11 +168,8 @@
     height: 100vh;
     width: 100vw;
     position: fixed;
-    background: linear-gradient(
-          90deg,
-          var(--line) 1px,
-          transparent 1px var(--size)
-        )
+    background:
+      linear-gradient(90deg, var(--line) 1px, transparent 1px var(--size))
         calc(var(--size) * 0.36) 50% / var(--size) var(--size),
       linear-gradient(var(--line) 1px, transparent 1px var(--size)) 0%
         calc(var(--size) * 0.32) / var(--size) var(--size);
@@ -179,6 +179,4 @@
     pointer-events: none;
     z-index: -1;
   }
-
-  
 }
